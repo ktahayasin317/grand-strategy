@@ -1,0 +1,719 @@
+source_id;name;country;pixels;merged_into_source_id;merged_into_name
+2188;Namayingo;UGA;7;3330;Busia
+2349;Mayuge;UGA;5;3013;Jinja
+2661;Wakiso;UGA;10;2907;Mpigi
+2939;Amolatar;UGA;9;2390;Nakasongola
+3069;Valmiera;LVA;9;3325;Valmiera
+3141;Makedonski Brod;MKD;11;3667;Sopište
+3147;Ballymena;GBR;11;3224;Antrim
+3190;Resen;MKD;5;3303;Ohrid
+3224;Antrim;GBR;22;3334;Ballymoney
+3269;Kočevje;SVN;6;3847;Kostel
+3277;Peja;KOS;7;3484;Dečani
+3283;Plužine;KOS;7;3407;Dragaš
+3303;Ohrid;MKD;12;3411;Debarca
+3307;Bar;MNE;7;3841;Budva
+3308;Berovo;MKD;10;3671;Pehčevo
+3312;Struga;MKD;14;2251;Elbasan
+3317;Štip;MKD;5;3447;Negotino
+3333;Kirklees;GBR;7;3468;Bradford
+3355;Kriva Palanka;MKD;11;2255;Kyustendil
+3357;Kumanovo;MKD;3;3367;Staro Nagoričane
+3360;Sigulda;LVA;3;3551;Mālpils
+3372;Radoviš;MKD;7;3648;Karbinci
+3374;Craigavon;GBR;11;3137;Armagh
+3379;Istok;KOS;11;3481;Zubin Potok
+3387;Demir Hisar;MKD;10;3704;Kruševo
+3389;Gevgelija;MKD;11;896;Centre Macedonia
+3390;Sveti Nikole;MKD;8;3548;Probištip
+3391;Delčevo;MKD;11;2255;Kyustendil
+3399;Ropaži;LVA;7;3782;Ikskile
+3417;Riga;LVA;6;3829;Carnikava
+3431;Iecava;LVA;9;3030;Bauska
+3434;Tolmin;SVN;3;3740;Kanal ob Soči
+3438;Veles;MKD;6;3177;Čaška
+3442;Lipljan;KOS;6;3947;Kosovo Polje
+3443;Bovec;SVN;8;1870;Udine
+3447;Negotino;MKD;15;3549;Demir Kapija
+3451;Tunapuna-Piarco Regional Corporation;TTO;12;3241;Sangre Grande Regional Corporation
+3456;Palauli;WSM;7;3888;Satupa'itea
+3466;Olaine;LVA;10;3435;Ozolnieki
+3475;Ķekava;LVA;9;3435;Ozolnieki
+3478;Slovenska Bistrica;SVN;2;4078;Ruše
+3481;Zubin Potok;KOS;22;3495;Skenderaj/Srbica
+3482;Krško;SVN;4;3675;Brežice
+3486;Bohinj;SVN;7;3686;Bled
+3493;Drugovo;MKD;15;3880;Vraneštica
+3495;Skenderaj/Srbica;KOS;31;3539;Klina
+3496;Renfrewshire;GBR;5;3651;Inverclyde
+3500;Kratovo;MKD;5;3548;Probištip
+3501;Vučitrn;KOS;5;3527;Kosovska Mitrovica
+3503;Caerphilly;GBR;4;3869;Blaenau Gwent
+3504;Bujumbura Mairie;BDI;4;3143;Bubanza
+3507;Suva Reka;KOS;5;3608;Orahovac
+3510;Uroševac/ferizaj;KOS;6;3830;Štimlje
+3518;Trebnje;SVN;3;3634;Litija
+3519;Tuamasaga;WSM;6;3689;Gaga'emauga
+3521;Vale of Glamorgan;GBR;11;3516;Bridgend
+3522;Novo Mesto;SVN;3;3874;Dolenjske Toplice
+3528;Kočani;MKD;5;3674;Makedonska Kamenica
+3529;Birmingham;GBR;7;3722;Solihull
+3531;Koper;SVN;10;2329;Istria
+3532;Nova Gorica;SVN;1;3740;Kanal ob Soči
+3538;Mališevo;KOS;4;3608;Orahovac
+3540;Valandovo;MKD;5;896;Centre Macedonia
+3543;Idrija;SVN;3;3595;Ajdovščina
+3546;Gaga'ifomauga;WSM;9;3689;Gaga'emauga
+3547;Strumica;MKD;6;896;Centre Macedonia
+3553;Viti/Vitina;KOS;10;3349;Gnjilane
+3555;Tetovo;MKD;7;3407;Dragaš
+3561;Sironko;UGA;11;3778;Bududa
+3563;Babīte;LVA;5;3754;Jūrmala
+3566;Sēja;LVA;8;3781;Inčukalns
+3568;Sevnica;SVN;6;4052;Škocjan
+3572;Ljubljana;SVN;2;4067;Jezersko
+3574;Kotor;MNE;6;3630;Herceg Novi
+3575;Postojna;SVN;3;3705;Logatec
+3576;Kamnik;SVN;3;3879;Luče
+3579;Békéscsaba;HUN;11;1692;Békés
+3580;Kačanik;KOS;7;3349;Gnjilane
+3582;Studeničani;MKD;3;3667;Sopište
+3584;Gradsko;MKD;9;3817;Rosoman
+3588;Glogovac;KOS;10;3539;Klina
+3590;Quneitra;SYR;9;3636;Western al-Samadania
+3595;Ajdovščina;SVN;11;3740;Kanal ob Soči
+3598;Val-de-Marne;FRA;6;2596;Essonne
+3600;West Dunbartonshire;GBR;10;2296;Stirling
+3601;Seine-Saint-Denis;FRA;10;2799;Val-d'Oise
+3603;Appenzell Ausserrhoden;CHE;9;3710;Appenzell Innerrhoden
+3604;Cerknica;SVN;2;3805;Vrhnika
+3605;Lipkovo;MKD;12;3367;Staro Nagoričane
+3610;Čučer-Sandevo;MKD;8;3349;Gnjilane
+3612;Kranjska Gora;SVN;8;1234;Carinthia
+3614;Wigan;GBR;5;3728;Merseyside
+3616;Rivière Noire;MUS;5;3878;Plaines Wilhems
+3619;East Dunbartonshire;GBR;10;2296;Stirling
+3623;Šentjur;SVN;1;3905;Celje
+3624;Sežana;SVN;2;3699;Trieste
+3626;Štrpce;KOS;10;3830;Štimlje
+3627;Ivančna Gorica;SVN;3;3871;Šmartno pri Litiji
+3628;Flacq;MUS;5;3867;Rivière du Rempart
+3631;Rochdale;GBR;6;3339;Calderdale
+3632;Pivka;SVN;10;3350;Ilirska Bistrica
+3634;Litija;SVN;6;3871;Šmartno pri Litiji
+3638;Gaborone;BWA;10;2873;South-East
+3641;Saraj;MKD;1;4035;Gjorče Petrov
+3643;Windsor and Maidenhead;GBR;4;3813;Bracknell Forest
+3645;Kampala;UGA;11;2907;Mpigi
+3646;Oldham;GBR;8;3764;Tameside
+3647;Al Daayen;QAT;7;2933;Al Khor
+3648;Karbinci;MKD;14;3807;Češinovo-Obleševo
+3649;Wokingham;GBR;8;3813;Bracknell Forest
+3650;Konče;MKD;11;3549;Demir Kapija
+3652;São Filipe;CPV;7;4086;Santa Catarina do Fogo
+3653;A'ana;WSM;12;3689;Gaga'emauga
+3655;Darlington;GBR;11;1259;North Yorkshire
+3658;Warrington;GBR;4;3931;Trafford
+3659;Laško;SVN;4;3905;Celje
+3660;Ormož;SVN;6;2900;Varaždin
+3661;Ādaži;LVA;3;3992;Saulkrasti
+3662;Vasilevo;MKD;11;3549;Demir Kapija
+3663;Santa Catarina;CPV;6;3891;Ribeira Grande de Santiago
+3664;Novo Selo;MKD;8;1597;Blagoevgrad
+3665;Hrpelje-Kozina;SVN;7;2329;Istria
+3666;Kaposvár;HUN;11;1629;Somogy
+3667;Sopište;MKD;23;3446;Dolneni
+3668;Gateshead;GBR;9;3832;Newcastle upon Tyne
+3669;Glasgow;GBR;11;2296;Stirling
+3673;Garkalne;LVA;11;3829;Carnikava
+3674;Makedonska Kamenica;MKD;16;2255;Kyustendil
+3675;Brežice;SVN;17;2348;Zagreb
+3678;Halton;GBR;10;3316;Flintshire
+3681;Newport;GBR;8;3058;Monmouthshire
+3683;Atua;WSM;11;3689;Gaga'emauga
+3686;Bled;SVN;14;1234;Carinthia
+3687;East Renfrewshire;GBR;10;2296;Stirling
+3688;Skopje;MKD;8;3729;Zelenikovo
+3689;Gaga'emauga;WSM;48;3888;Satupa'itea
+3690;Želino;MKD;4;3752;Brvenica
+3693;Savanne;MUS;5;3878;Plaines Wilhems
+3695;Umm Salal;QAT;9;2933;Al Khor
+3697;Hauts-de-Seine;FRA;6;3788;Paris
+3698;Slovenj Gradec;SVN;1;3909;Dravograd
+3699;Trieste;ITA;12;2329;Istria
+3700;Stockton-on-Tees;GBR;5;1259;North Yorkshire
+3701;Mjini Magharibi;TZA;10;3257;Unguja South
+3702;Bromley;GBR;3;1998;Kent
+3703;Al Farwaniyah;KWT;5;2018;Al Ahmadi
+3704;Kruševo;MKD;17;3948;Krivogaštani
+3705;Logatec;SVN;8;3805;Vrhnika
+3706;Žužemberk;SVN;7;3874;Dolenjske Toplice
+3707;Jegunovce;MKD;6;3779;Tearce
+3708;Thurrock;GBR;9;3637;Medway
+3709;Camiguin;PHL;9;2547;Misamis Oriental
+3711;Sunderland;GBR;9;2343;Durham
+3712;Penal-Debe Regional Corporation;TTO;12;3402;Princes Town
+3713;Algiers;DZA;11;2685;Blida
+3716;Newtownabbey;GBR;5;3334;Ballymoney
+3717;Železniki;SVN;4;1234;Carinthia
+3718;Ribeira Brava;CPV;9;3972;Tarrafal de São Nicolau
+3719;Kuala Lumpur;MYS;11;1712;Selangor
+3720;Salaspils;LVA;7;3829;Carnikava
+3721;Fa'asaleleaga;WSM;9;3888;Satupa'itea
+3722;Solihull;GBR;16;2565;Worcestershire
+3723;Famagusta;CYP;7;3859;Dhekelia
+3725;Grand Port;MUS;7;3742;Moka
+3726;Blackburn with Darwen;GBR;7;2156;Lancashire
+3728;Merseyside;GBR;10;2156;Lancashire
+3729;Zelenikovo;MKD;24;3177;Čaška
+3730;Nagykanizsa;HUN;11;2183;Zala
+3731;Knowsley;GBR;3;2156;Lancashire
+3732;Črna na Koroškem;SVN;2;1234;Carinthia
+3733;Sefton;GBR;11;2156;Lancashire
+3734;Dún Laoghaire–Rathdown;IRL;7;3804;Dublin
+3735;Ribnica;SVN;2;3899;Dobrepolje
+3736;Loška Dolina;SVN;6;3350;Ilirska Bistrica
+3739;Mērsrags;LVA;10;2497;Talsi
+3740;Kanal ob Soči;SVN;23;3797;Cerkno
+3741;Ormoc;PHL;8;2028;Leyte
+3742;Moka;MUS;12;3878;Plaines Wilhems
+3744;Loški Potok;SVN;5;4083;Sodražica
+3745;Bamako;MLI;9;362;Koulikoro
+3746;San Juan–Laventille;TTO;8;3932;Diego Martin Regional Corporation
+3747;Divača;SVN;7;2329;Istria
+3748;Vrapčište;MKD;3;3801;Bogovinje
+3749;Semič;SVN;3;3874;Dolenjske Toplice
+3750;Brčko;BIH;9;2877;Bijeljina
+3751;Salford;GBR;1;3931;Trafford
+3752;Brvenica;MKD;14;3446;Dolneni
+3753;Banjul;GMB;10;2901;West Coast
+3756;Szombathely;HUN;10;2103;Vas
+3759;Škofja Loka;SVN;2;3827;Radovljica
+3760;Torfaen;GBR;8;3058;Monmouthshire
+3761;Občina Gorenja vas-Poljane;SVN;4;3797;Cerkno
+3762;Bosilovo;MKD;11;1597;Blagoevgrad
+3763;Tel Aviv;ISR;10;2992;Central
+3764;Tameside;GBR;13;3339;Calderdale
+3765;Pamplemousses;MUS;2;3878;Plaines Wilhems
+3767;Zajas;MKD;5;3880;Vraneštica
+3769;Washington;USA;10;776;Maryland
+3770;Tržič;SVN;3;3827;Radovljica
+3771;Debar;MKD;8;3785;Centar Župa
+3772;Saint Andrew;DMA;10;3955;Saint Joseph
+3775;Banaadir;SOM;7;1073;Middle Shebelle
+3777;Manchester;GBR;4;3339;Calderdale
+3778;Bududa;UGA;22;3450;Mbale
+3779;Tearce;MKD;15;3830;Štimlje
+3780;Stockport;GBR;10;3339;Calderdale
+3782;Ikskile;LVA;17;3829;Carnikava
+3783;South West Community Development Council;SGP;6;1053;Johor
+3785;Centar Župa;MKD;18;2493;Dibër
+3786;Olongapo;PHL;11;2398;Zambales
+3787;Hartlepool;GBR;8;2343;Durham
+3790;Bristol;GBR;10;3483;Bath and North East Somerset
+3791;Grosuplje;SVN;3;3871;Šmartno pri Litiji
+3792;Moravske Toplice;SVN;11;3114;Međimurje
+3793;Skrīveri;LVA;6;3597;Lielvārde
+3794;Havering;GBR;11;2025;Essex
+3795;Bolton;GBR;8;2156;Lancashire
+3796;Mārupe;LVA;9;3754;Jūrmala
+3797;Cerkno;SVN;36;1234;Carinthia
+3798;Dunaújváros;HUN;9;1918;Fejér
+3799;Belfast;GBR;6;3334;Ballymoney
+3800;Yuen Long;HKG;2;182;Guangdong
+3801;Bogovinje;MKD;12;3407;Dragaš
+3803;Liverpool;GBR;9;2156;Lancashire
+3804;Dublin;IRL;15;3346;Fingal
+3805;Vrhnika;SVN;23;4075;Žiri
+3806;Djibouti;DJI;9;2891;Arta
+3807;Češinovo-Obleševo;MKD;28;3549;Demir Kapija
+3808;Zvečan;KOS;10;3527;Kosovska Mitrovica
+3809;Dojran;MKD;6;896;Centre Macedonia
+3810;Asunción;PRY;9;2566;Central
+3813;Bracknell Forest;GBR;20;2660;Buckinghamshire
+3814;Hillingdon;GBR;3;2660;Buckinghamshire
+3815;Coventry;GBR;9;2500;Warwickshire
+3817;Rosoman;MKD;16;3177;Čaška
+3819;Žalec;SVN;2;3970;Ljubno
+3821;Cardiff;GBR;9;3516;Bridgend
+3822;Blackpool;GBR;7;2156;Lancashire
+3823;Dobrova–Polhov Gradec;SVN;2;1234;Carinthia
+3824;Zagorje ob Savi;SVN;1;4061;Vransko
+3825;Dushanbe;TJK;11;718;districts of Republican Subordination
+3826;Stoke-on-Trent;GBR;8;2250;Staffordshire
+3827;Radovljica;SVN;19;1234;Carinthia
+3829;Carnikava;LVA;49;3615;Baldone
+3830;Štimlje;KOS;42;3349;Gnjilane
+3831;Quezon City;PHL;1;3086;Rizal
+3832;Newcastle upon Tyne;GBR;14;2343;Durham
+3833;Daugavpils;LVA;9;2455;Daugavpils
+3834;Hsinchu;TWN;9;2979;Hsinchu
+3836;Ribeira Grande;CPV;11;3427;Porto Novo
+3837;Merthyr Tydfil;GBR;6;3343;Rhondda Cynon Taf
+3838;Torbay;GBR;11;1445;Devon
+3841;Budva;MNE;18;3051;Cetinje
+3842;Salgótarján;HUN;8;2424;Nógrád
+3843;Bury;GBR;7;2156;Lancashire
+3844;Aizkraukle;LVA;8;3384;Koknese
+3845;Lantau Island;HKG;28;3896;North District
+3846;Érd;HUN;8;1918;Fejér
+3848;Gwangju;KOR;7;1229;South Jeolla
+3849;Sumqayit;AZE;9;2646;Absheron
+3850;Sandwell;GBR;3;2565;Worcestershire
+3851;Solčava;SVN;3;3879;Luče
+3852;Castlereagh;GBR;6;3334;Ballymoney
+3853;Northern;BHR;7;4028;Central
+3854;Zalaegerszeg;HUN;9;2183;Zala
+3855;Šmarje pri Jelšah;SVN;2;3883;Slovenske Konjice
+3856;North Down;GBR;9;3361;Ards
+3857;Walsall;GBR;5;2250;Staffordshire
+3860;Komen;SVN;5;4006;Miren–Kostanjevica
+3862;Obiliq;KOS;4;3527;Kosovska Mitrovica
+3863;Lemland;ALD;9;3714;Jomala
+3864;Ljutomer;SVN;1;4032;Murska Sobota
+3866;Vipava;SVN;8;2329;Istria
+3867;Rivière du Rempart;MUS;14;3878;Plaines Wilhems
+3868;Bacolod;PHL;7;1760;Negros Occidental
+3869;Blaenau Gwent;GBR;13;3343;Rhondda Cynon Taf
+3870;Tobago;TTO;5;3895;Tobago
+3871;Šmartno pri Litiji;SVN;19;3874;Dolenjske Toplice
+3874;Dolenjske Toplice;SVN;44;3899;Dobrepolje
+3876;Oslomej;MKD;3;3880;Vraneštica
+3877;Bishkek;KGZ;8;867;Chuy
+3879;Luče;SVN;10;1234;Carinthia
+3880;Vraneštica;MKD;29;3411;Debarca
+3881;Barnet;GBR;2;3936;Enfield
+3883;Slovenske Konjice;SVN;9;4078;Ruše
+3884;Bălți;MDA;8;3134;Drochia
+3885;Dundee;GBR;8;2346;Angus
+3886;Šentjernej;SVN;6;2348;Zagreb
+3887;Dudley;GBR;7;2565;Worcestershire
+3888;Satupa'itea;WSM;71;3943;Vaisigano
+3889;Paramaribo;SUR;8;2770;Commewijne
+3890;Halton;GBR;10;2156;Lancashire
+3891;Ribeira Grande de Santiago;CPV;17;4089;São Miguel
+3892;Middle Caicos;TCA;7;3989;North Caicos
+3896;North District;HKG;42;182;Guangdong
+3897;Ig;SVN;1;3924;Brezovica
+3898;Carrickfergus;GBR;6;3401;Larne
+3899;Dobrepolje;SVN;53;3847;Kostel
+3900;Tatabánya;HUN;7;2457;Komárom-Esztergom
+3901;Tarrafal;CPV;5;4089;São Miguel
+3902;South Tyneside;GBR;4;2343;Durham
+3903;Bogdanci;MKD;7;896;Centre Macedonia
+3904;Damascus;SYR;7;973;Rif Dimashq
+3905;Celje;SVN;14;4078;Ruše
+3907;Brighton and Hove;GBR;6;2626;East Sussex
+3909;Dravograd;SVN;3;4036;Ravne na Koroškem
+3910;Chandigarh;IND;7;521;Punjab
+3912;Sayh Mudayrah;ARE;8;1919;Al Buraimi
+3913;Šoštanj;SVN;2;3970;Ljubno
+3914;Naga;PHL;6;2037;Camarines Sur
+3915;Kep;KHM;9;2135;Kampot
+3916;Iloilo;PHL;6;2179;Iloilo
+3917;Podvelka;SVN;1;919;Styria
+3918;Lovrenc na Pohorju;SVN;2;4038;Ribnica na Pohorju
+3919;Nottingham;GBR;7;2408;Nottinghamshire
+3920;Cotabato;PHL;6;2148;Maguindanao
+3921;Gornji Grad;SVN;3;1234;Carinthia
+3922;Croydon;GBR;9;2620;Surrey
+3923;Jelgava;LVA;7;2701;Jelgava
+3924;Brezovica;SVN;8;3847;Kostel
+3925;Doha;QAT;10;2871;Al Wakrah
+3926;Bissau;GNB;8;3259;Biombo
+3927;Kozje;SVN;2;4078;Ruše
+3931;Trafford;GBR;12;2156;Lancashire
+3932;Diego Martin Regional Corporation;TTO;18;3241;Sangre Grande Regional Corporation
+3933;Trbovlje;SVN;2;3847;Kostel
+3934;Ventspils;LVA;7;2214;Ventspils
+3935;Cebu;PHL;13;2204;Cebu
+3936;Enfield;GBR;15;2627;Hertfordshire
+3937;North Tyneside;GBR;7;2343;Durham
+3938;Ilinden;MKD;3;3367;Staro Nagoričane
+3939;Capital;KWT;15;1236;Al Jahra
+3940;Velenje;SVN;7;3970;Ljubno
+3941;Derby;GBR;8;2228;Derbyshire
+3946;N'Djamena;TCD;7;610;Chari-Baguirmi
+3947;Kosovo Polje;KOS;15;3349;Gnjilane
+3948;Krivogaštani;MKD;25;3411;Debarca
+3949;Nakhchivan;AZE;6;3040;Babek
+3950;Saint David;DMA;3;3955;Saint Joseph
+3952;Sai Kung;HKG;8;182;Guangdong
+3953;Brda;SVN;7;1870;Udine
+3954;Akrotiri;WSB;10;2970;Limassol
+3955;Saint Joseph;DMA;24;4076;Saint Patrick
+3957;Keelung;TWN;6;3633;Taipei
+3958;São Domingos;CPV;2;3998;Santa Cruz
+3959;Radlje ob Dravi;SVN;2;919;Styria
+3963;Medvode;SVN;3;4067;Jezersko
+3964;Novo Brdo;KOS;7;3349;Gnjilane
+3965;Lucena;PHL;5;1651;Quezon
+3966;Cerklje na Gorenjskem;SVN;1;4067;Jezersko
+3967;Lendava;SVN;5;3114;Međimurje
+3968;Galway;IRL;7;1482;Galway
+3970;Ljubno;SVN;33;4036;Ravne na Koroškem
+3973;Luton;GBR;7;3144;Central Bedfordshire
+3974;Maputo;MOZ;7;868;Maputo
+3975;Muntinlupa;PHL;1;3035;Cavite
+3976;Pesnica;SVN;1;4090;Kungota
+3977;Vojnik;SVN;1;4031;Vitanje
+3978;Tacloban;PHL;7;2028;Leyte
+3979;Central Singapore Community Development Council;SGP;1;4019;North West
+3981;Lukovica;SVN;1;4022;Moravče
+3982;Šentilj;SVN;5;4090;Kungota
+3983;Leicester;GBR;6;2433;Leicestershire
+3984;Liepāja;LVA;7;3258;Grobiņa
+3986;Wolverhampton;GBR;6;2250;Staffordshire
+3987;Bloke;SVN;4;4075;Žiri
+3989;North Caicos;TCA;15;3928;Providenciales and West Caicos
+3990;Gorišnica;SVN;1;4032;Murska Sobota
+3991;Bexley;GBR;2;2025;Essex
+3992;Saulkrasti;LVA;11;3781;Inčukalns
+3993;Sant Julià de Lòria;AND;3;1164;Lleida
+3994;;RUS;8;13;Yamalo-Nenets Autonomous Okrug
+3996;Ordino;AND;3;1852;Ariège
+3997;Mosteiros;CPV;5;4086;Santa Catarina do Fogo
+3998;Santa Cruz;CPV;5;4089;São Miguel
+3999;Dagupan;PHL;7;2033;Pangasinan
+4001;Canillo;AND;4;1852;Ariège
+4002;Majšperk;SVN;3;4078;Ruše
+4003;Domžale;SVN;1;4067;Jezersko
+4006;Miren–Kostanjevica;SVN;13;2329;Istria
+4008;La Massana;AND;7;1164;Lleida
+4009;Cork;IRL;4;1356;Cork
+4010;Gornji Petrovci;SVN;1;2103;Vas
+4011;Francistown;BWA;6;1987;North-East
+4012;Encamp;AND;3;1852;Ariège
+4013;Soufrière Quarter;LCA;2;4062;Anse la Raye Quarter
+4014;Zreče;SVN;2;4031;Vitanje
+4015;Plymouth;GBR;6;1445;Devon
+4016;Rogaška Slatina;SVN;11;4078;Ruše
+4018;Ganja;AZE;7;3050;Goygol
+4019;North West;SGP;7;1053;Johor
+4020;Kingston upon Hull;GBR;7;2288;East Riding of Yorkshire
+4022;Moravče;SVN;5;4067;Jezersko
+4024;Bangui;CAF;6;790;Ombella-M'Poko Prefecture
+4026;Prevalje;SVN;1;1234;Carinthia
+4027;Jervis Bay Territory;AUS;6;32;New South Wales
+4028;Central;BHR;18;3534;Southern
+4029;Labuan;MYS;6;438;Sabah
+4030;Southampton;GBR;5;1973;Hampshire
+4031;Vitanje;SVN;7;4078;Ruše
+4032;Murska Sobota;SVN;27;2900;Varaždin
+4034;Escaldes-Engordany;AND;3;1164;Lleida
+4035;Gjorče Petrov;MKD;6;3349;Gnjilane
+4036;Ravne na Koroškem;SVN;46;1234;Carinthia
+4037;Selnica ob Dravi;SVN;1;919;Styria
+4038;Ribnica na Pohorju;SVN;6;4078;Ruše
+4039;Harrow;GBR;2;2627;Hertfordshire
+4040;Jesenice;SVN;5;1234;Carinthia
+4042;Saint Thomas;VIR;7;3875;British Virgin Islands
+4043;Ealing;GBR;1;2627;Hertfordshire
+4044;Redbridge;GBR;1;2025;Essex
+4045;Saint George;GRD;14;4074;Saint Andrew
+4046;Beltinci;SVN;1;2900;Varaždin
+4047;Hounslow;GBR;5;2620;Surrey
+4050;Chiayi;TWN;5;2728;Chiayi
+4051;Hrastnik;SVN;1;4093;Radeče
+4052;Škocjan;SVN;11;2348;Zagreb
+4053;Sadarak;AZE;7;3214;Sharur
+4054;Plasnica;MKD;5;3411;Debarca
+4056;Slough;GBR;8;2660;Buckinghamshire
+4057;Middlesbrough;GBR;6;1259;North Yorkshire
+4058;Nacional;DOM;5;3041;Santo Domingo
+4059;Castries Quarter;LCA;1;4062;Anse la Raye Quarter
+4060;Mubarak Al-Kabeer;KWT;3;2018;Al Ahmadi
+4061;Vransko;SVN;2;1234;Carinthia
+4064;Metlika;SVN;7;2348;Zagreb
+4067;Jezersko;SVN;34;1234;Carinthia
+4068;Butel;MKD;3;3349;Gnjilane
+4070;Apače;SVN;2;919;Styria
+4071;South East Community Development Council;SGP;3;1053;Johor
+4075;Žiri;SVN;32;1234;Carinthia
+4078;Ruše;SVN;67;2864;Krapina-Zagorje
+4079;Križevci;SVN;2;2900;Varaždin
+4080;Tsuen Wan;HKG;1;182;Guangdong
+4082;Portsmouth;GBR;8;1973;Hampshire
+4083;Sodražica;SVN;11;3847;Kostel
+4084;Greenwich;GBR;1;2025;Essex
+4085;Vuzenica;SVN;4;1234;Carinthia
+4087;Angeles;PHL;5;2758;Pampanga
+4088;Podlehnik;SVN;2;2900;Varaždin
+4090;Kungota;SVN;14;919;Styria
+4091;Brent;GBR;3;2627;Hertfordshire
+4092;Reading;GBR;4;2660;Buckinghamshire
+4093;Radeče;SVN;7;3847;Kostel
+4096;Mirna Peč;SVN;4;3874;Dolenjske Toplice
+4097;Sutton;GBR;1;2620;Surrey
+4099;Saint Martin;MAF;2;4313;Sint Maarten
+4100;Southend-on-Sea;GBR;4;2025;Essex
+4101;Rače–Fram;SVN;4;4078;Ruše
+4102;Baguio;PHL;6;2606;Benguet
+4103;Şirvan;AZE;4;2789;Sabirabad
+4104;USNB, Guantanamo Bay;USG;6;1883;Guantánamo
+4105;Tuen Mun;HKG;6;3845;Lantau Island
+4106;Sha Tin;HKG;2;3896;North District
+4108;Waterford;IRL;5;2562;Waterford
+4109;Hawally;KWT;6;3939;Capital
+4110;Rogašovci;SVN;4;919;Styria
+4111;Saint John;DMA;2;4271;Saint Peter
+4112;Yevlakh;AZE;6;2805;Yevlakh
+4113;Barking and Dagenham;GBR;4;3794;Havering
+4114;Rēzekne;LVA;5;2186;Rēzekne
+4115;Pointe-Noire;COG;5;1255;Kouilou
+4116;Saint Philip;BRB;2;4273;Saint John
+4117;Kičevo;MKD;7;3493;Drugovo
+4118;Stopiņi;LVA;4;3673;Garkalne
+4119;Zrnovci;MKD;6;3807;Češinovo-Obleševo
+4120;Newham;GBR;2;3794;Havering
+4121;Škofljica;SVN;4;3924;Brezovica
+4122;Saint Paul;DMA;2;3955;Saint Joseph
+4123;Kingston upon Thames;GBR;3;2620;Surrey
+4124;Poole;GBR;3;2309;Dorset
+4126;Žetale;SVN;4;4170;Rogatec
+4127;Saint John;VIR;6;3875;British Virgin Islands
+4128;Šenčur;SVN;5;4242;Komenda
+4129;Borovnica;SVN;4;3805;Vrhnika
+4131;Šalovci;SVN;5;4396;Hodoš
+4132;Alo;WLF;4;4257;Sigave
+4133;Nazarje;SVN;4;3970;Ljubno
+4134;Žirovnica;SVN;5;3827;Radovljica
+4136;Saint Mary;ATG;3;4161;Saint Paul
+4138;Chaguanas;TTO;4;3329;Couva-Tabaquite-Talparo
+4139;Waltham Forest;GBR;2;2025;Essex
+4140;Duplek;SVN;2;3982;Šentilj
+4142;Christ Church;BRB;1;4273;Saint John
+4143;Koror;PLW;7;4209;Aimeliik
+4144;Basel-Stadt;CHE;5;3286;Basel-Landschaft
+4145;Merton;GBR;4;2620;Surrey
+4146;Sowa;BWA;5;223;Central
+4148;Littoral;BEN;2;2502;Atlantique
+4149;Callao;PER;7;2589;Lima
+4150;Sveta Ana;SVN;3;919;Styria
+4151;Prebold;SVN;1;4186;Polzela
+4152;Praia;CPV;4;4266;São Lourenço dos Órgãos
+4153;Saint George;VCT;3;4259;Saint Andrew
+4154;Grad;SVN;2;4299;Kuzma
+4155;Eastern District;ASM;5;4065;Western District
+4156;Radenci;SVN;4;4032;Murska Sobota
+4157;Caloocan;PHL;2;2610;Bulacan
+4158;Saint George;DMA;3;3955;Saint Joseph
+4159;Praslin Quarter;LCA;2;4188;Dauphin Quarter
+4160;Lapu-Lapu;PHL;5;4206;Mandaue
+4161;Saint Paul;ATG;6;4267;Saint Peter
+4162;Va'a-o-Fonoti;WSM;5;3683;Atua
+4163;Saint Anthony;MSR;1;4347;Saint George
+4164;Ceuta;ESP;6;1219;Tangier-Tetouan
+4165;Putrajaya;MYS;5;1712;Selangor
+4168;Lewisham;GBR;1;4250;Tower Hamlets
+4170;Rogatec;SVN;9;2864;Krapina-Zagorje
+4171;Southern District;HKG;4;4392;Central and Western District
+4173;Aiga-i-le-Tai;WSM;4;3653;A'ana
+4174;Shaki;AZE;6;2503;Sheki
+4175;Piran;SVN;2;4287;Izola
+4176;Mingachevir;AZE;2;2805;Yevlakh
+4177;Vevčani;MKD;6;3312;Struga
+4178;Saint John;GRD;2;4217;Saint David
+4179;Bistrica ob Sotli;SVN;5;4016;Rogaška Slatina
+4180;Dol pri Ljubljani;SVN;5;4370;Trzin
+4182;Southwark;GBR;1;4250;Tower Hamlets
+4183;Jēkabpils;LVA;4;3415;Sala
+4184;Starše;SVN;1;4363;Miklavž na Dravskem Polju
+4186;Polzela;SVN;3;4200;Tabor
+4187;Dobrna;SVN;4;3940;Velenje
+4188;Dauphin Quarter;LCA;5;4190;Gros Islet Quarter
+4189;Limerick;IRL;5;2233;Limerick
+4190;Gros Islet Quarter;LCA;8;4062;Anse la Raye Quarter
+4193;Saint Patrick;VCT;1;4259;Saint Andrew
+4194;Haringey;GBR;3;3936;Enfield
+4196;Destrnik;SVN;1;3982;Šentilj
+4197;Lambeth;GBR;2;2620;Surrey
+4198;Valenzuela City;PHL;2;2610;Bulacan
+4199;Mežica;SVN;5;4036;Ravne na Koroškem
+4200;Tabor;SVN;7;4304;Šmartno ob Paki
+4201;Horjul;SVN;6;3805;Vrhnika
+4204;Aračinovo;MKD;5;3605;Lipkovo
+4205;Oplotnica;SVN;3;3883;Slovenske Konjice
+4206;Mandaue;PHL;9;3935;Cebu
+4208;Vodice;SVN;1;4242;Komenda
+4209;Aimeliik;PLW;9;4232;Ngatpang
+4210;Tivat;MNE;5;3630;Herceg Novi
+4211;Saint James;BRB;1;4278;Saint Peter
+4212;Saint Pierre and Miquelon;SPM;4;3644;Miquelon-Langlade
+4213;Valmiera;LVA;5;3238;Valmiera
+4216;Port Louis;MUS;3;4360;Port Louis
+4217;Saint David;GRD;5;4045;Saint George
+4218;Saint Patrick;GRD;3;4316;Saint Mark
+4219;São Salvador do Mundo;CPV;2;4089;São Miguel
+4221;La Digue;SYC;9;4321;Grand'Anse Praslin
+4222;Saint Michael;BRB;3;4251;Saint Thomas
+4225;Muta;SVN;2;919;Styria
+4226;Saint Philip;ATG;2;4267;Saint Peter
+4227;Markovci;SVN;3;4307;Sveti Andraž v Slovenskih Goricah
+4228;Capital;BHR;3;4252;Muharraq
+4229;Štore;SVN;3;3905;Celje
+4230;Grenadines;VCT;11;4256;Carriacou and Petite Martinique
+4231;Paul;CPV;5;3836;Ribeira Grande
+4232;Ngatpang;PLW;12;4274;Ngchesar
+4234;Kisela Voda;MKD;1;4502;Čair
+4235;Saint Lucy;BRB;1;4278;Saint Peter
+4236;Choiseul Quarter;LCA;1;4013;Soufrière Quarter
+4239;Naklo;SVN;4;3827;Radovljica
+4240;Selebi-Phikwe;BWA;4;223;Central
+4242;Komenda;SVN;8;4067;Jezersko
+4244;Kökar;ALD;7;4353;Sottunga
+4245;Las Pinas;PHL;2;3035;Cavite
+4246;Saint George Basseterre;KNA;1;4364;Saint Peter Basseterre
+4247;Bournemouth;GBR;4;2309;Dorset
+4249;Micoud Quarter;LCA;2;4253;Laborie Quarter
+4250;Tower Hamlets;GBR;4;3922;Croydon
+4251;Saint Thomas;BRB;4;4273;Saint John
+4252;Muharraq;BHR;8;4028;Central
+4253;Laborie Quarter;LCA;7;4062;Anse la Raye Quarter
+4255;Malé;MDV;4;4519;Kaafu Atoll
+4256;Carriacou and Petite Martinique;GRD;17;4259;Saint Andrew
+4259;Saint Andrew;VCT;25;4021;Saint David
+4260;Saint James Windward;KNA;2;4364;Saint Peter Basseterre
+4261;Beirut;LBN;4;2683;Mount Lebanon
+4262;Ngardmau;PLW;3;4275;Ngaraard
+4263;Saint Peter;MSR;4;4347;Saint George
+4264;Trnovska Vas;SVN;1;4268;Benedikt
+4266;São Lourenço dos Órgãos;CPV;7;3891;Ribeira Grande de Santiago
+4267;Saint Peter;ATG;12;4288;Saint George
+4268;Benedikt;SVN;4;4307;Sveti Andraž v Slovenskih Goricah
+4270;Macau;MAC;5;182;Guangdong
+4271;Saint Peter;DMA;6;3772;Saint Andrew
+4272;Mengeš;SVN;2;4067;Jezersko
+4273;Saint John;BRB;10;4303;Saint Joseph
+4274;Ngchesar;PLW;14;4359;Melekeok
+4275;Ngaraard;PLW;4;4323;Ngiwal
+4276;Kingston;JAM;3;3513;Saint Andrew
+4277;Hackney;GBR;1;3936;Enfield
+4278;Saint Peter;BRB;5;4303;Saint Joseph
+4281;Šempeter–Vrtojba;SVN;3;4006;Miren–Kostanjevica
+4283;Honiara;SLB;4;2036;Guadalcanal
+4284;Hajdina;SVN;4;4307;Sveti Andraž v Slovenskih Goricah
+4285;Stepanakert;AZE;2;3102;Khojali
+4287;Izola;SVN;5;2329;Istria
+4288;Saint George;ATG;14;4069;Saint John
+4289;Port Glaud;SYC;1;4467;Beau Vallon
+4291;Aerodrom;MKD;4;3729;Zelenikovo
+4294;North East Community Development Council;SGP;3;1053;Johor
+4296;Balzers;LIE;1;4334;Vaduz
+4297;Point Fortin;TTO;4;3457;Siparia Regional Corporation
+4298;Podčetrtek;SVN;2;4016;Rogaška Slatina
+4299;Kuzma;SVN;6;1955;Burgenland
+4301;Veržej;SVN;3;4032;Murska Sobota
+4302;Monaco;MCO;3;1976;Alpes-Maritimes
+4304;Šmartno ob Paki;SVN;11;3970;Ljubno
+4306;Marikina;PHL;3;3086;Rizal
+4307;Sveti Andraž v Slovenskih Goricah;SVN;15;4032;Murska Sobota
+4310;Conakry;GIN;4;2378;Dubréka Prefecture
+4311;Transnistria;MDA;3;3247;Transnistria
+4312;Velika Polana;SVN;3;4422;Odranci
+4313;Sint Maarten;SXM;6;4571;Sandy Ground
+4316;Saint Mark;GRD;6;4045;Saint George
+4317;Curepipe;MUS;2;3878;Plaines Wilhems
+4318;Baie Sainte Anne;SYC;2;4321;Grand'Anse Praslin
+4323;Ngiwal;PLW;5;4359;Melekeok
+4325;Peleliu;PLW;3;4351;Angaur
+4328;Dobje;SVN;4;3905;Celje
+4329;Christ Church Nichola Town;KNA;1;4386;Saint Paul Capisterre
+4330;Melilla;ESP;4;457;Oriental
+4331;Lobatse;BWA;4;2873;South-East
+4333;San Fernando;TTO;2;3712;Penal-Debe Regional Corporation
+4334;Vaduz;LIE;5;2411;St. Gallen
+4336;Lankaran;AZE;4;3072;Lankaran
+4337;Andorra la Vella;AND;3;4008;La Massana
+4338;Mġarr;MLT;1;4482;Qala
+4341;Islington;GBR;1;4348;Kensington and Chelsea
+4342;Quatre Bornes;MUS;2;3878;Plaines Wilhems
+4344;Pasay;PHL;1;4389;Navotas
+4345;Saint George;BMU;1;4581;St. George
+4346;Zavrč;SVN;4;2900;Varaždin
+4348;Kensington and Chelsea;GBR;4;4479;London
+4350;Saint George Gingerland;KNA;2;4487;Saint Paul Charlestown
+4353;Sottunga;ALD;13;4094;Kumlinge
+4354;Malabon;PHL;1;2610;Bulacan
+4356;Mariehamn;ALD;5;3714;Jomala
+4359;Melekeok;PLW;21;4383;Ngarchelong
+4360;Port Louis;MUS;6;4387;Beau Bassin-Rose Hill
+4361;Freeport;BHS;4;3377;West Grand Bahama
+4363;Miklavž na Dravskem Polju;SVN;4;4078;Ruše
+4364;Saint Peter Basseterre;KNA;4;4487;Saint Paul Charlestown
+4366;Trinity Palmetto Point;KNA;2;4386;Saint Paul Capisterre
+4369;Kobilje;SVN;2;4422;Odranci
+4370;Trzin;SVN;7;4067;Jezersko
+4371;Port of Spain;TTO;2;3932;Diego Martin Regional Corporation
+4372;Fujairah;ARE;4;1653;Al Batinah North
+4377;Baie Lazare;SYC;1;4492;Plaisance
+4378;Kwun Tong;HKG;1;4423;Wong Tai Sin District
+4379;Luxor;EGY;3;2313;Qena
+4380;East End;AIA;2;4586;Island Harbour
+4382;Kwai Tsing;HKG;1;3896;North District
+4386;Saint Paul Capisterre;KNA;7;4414;Saint Mary Cayon
+4387;Beau Bassin-Rose Hill;MUS;8;3878;Plaines Wilhems
+4388;Serravalle;SMR;2;3103;Rimini
+4389;Navotas;PHL;5;2610;Bulacan
+4390;Šuto Orizari;MKD;1;3610;Čučer-Sandevo
+4392;Central and Western District;HKG;6;3845;Lantau Island
+4396;Hodoš;SVN;7;2103;Vas
+4397;Mandaluyong;PHL;1;4459;San Juan
+4401;Takamaka;SYC;1;4428;Anse Royale
+4403;West End;AIA;1;4515;
+4404;Saint Mark;DMA;2;4503;Saint Luke
+4410;Arima;TTO;2;3451;Tunapuna-Piarco Regional Corporation
+4414;Saint Mary Cayon;KNA;9;4487;Saint Paul Charlestown
+4416;Haa Dhaalu Atoll;MDV;9;4433;Haa Alif Atoll
+4418;Krsko;SVN;2;3675;Brežice
+4419;Żebbuġ;MLT;1;4486;Għarb
+4420;Shusha;AZE;2;3102;Khojali
+4422;Odranci;SVN;8;3792;Moravske Toplice
+4423;Wong Tai Sin District;HKG;2;4490;Yau Tsim Mong
+4424;Ruggell;LIE;1;3710;Appenzell Innerrhoden
+4425;Spanish Wells;BHS;1;4501;Harbour Island
+4426;Planken;LIE;1;2411;St. Gallen
+4428;Anse Royale;SYC;2;4546;Pointe La Rue
+4430;Chiesanuova;SMR;2;3103;Rimini
+4438;Mosta;MLT;1;4482;Qala
+4440;Hamilton;BMU;1;4470;Smith's Parish
+4447;Paget Parish;BMU;1;4585;Hamilton
+4448;Sandys Parish;BMU;4;4585;Hamilton
+4450;Dingli;MLT;2;4482;Qala
+4452;Saint Lawrence;MLT;1;4486;Għarb
+4454;Centar;MKD;1;3610;Čučer-Sandevo
+4456;Mont Fleuri;SYC;1;4507;La Rivière Anglaise
+4457;Qrendi;MLT;1;4595;Mdina
+4459;San Juan;PHL;3;2610;Bulacan
+4465;Naftalan;AZE;1;2680;Goranboy
+4467;Beau Vallon;SYC;2;4566;Mont Buxton
+4470;Smith's Parish;BMU;2;4581;St. George
+4479;London;GBR;6;3936;Enfield
+4482;Qala;MLT;5;4595;Mdina
+4485;Gibraltar;GIB;2;1565;Cádiz
+4486;Għarb;MLT;4;4587;Fontana
+4488;Razkrižje;SVN;2;3792;Moravske Toplice
+4490;Yau Tsim Mong;HKG;5;3845;Lantau Island
+4492;Plaisance;SYC;2;4566;Mont Buxton
+4497;St. Julian's;MLT;1;4532;Għargħur
+4500;Schellenberg;LIE;3;2411;St. Gallen
+4501;Harbour Island;BHS;3;3784;North Eleuthera
+4502;Čair;MKD;3;3729;Zelenikovo
+4503;Saint Luke;DMA;4;3955;Saint Joseph
+4507;La Rivière Anglaise;SYC;2;4566;Mont Buxton
+4513;Brazilian Island;BRI;1;342;Corrientes
+4514;Għajnsielem;MLT;1;4587;Fontana
+4515;;AIA;6;4571;Sandy Ground
+4532;Għargħur;MLT;2;4595;Mdina
+4533;Montegiardino;SMR;3;3103;Rimini
+4546;Pointe La Rue;SYC;3;4566;Mont Buxton
+4555;Les Mamelles;SYC;1;4566;Mont Buxton
+4571;Sandy Ground;AIA;14;4572;The Quarter
+4572;The Quarter;AIA;15;4586;Island Harbour
+4578;Santa Luċija;MLT;2;4593;Pietà
+4581;St. George;BMU;4;4585;Hamilton
+4584;Birgu;MLT;1;4593;Pietà
+4587;Fontana;MLT;6;4595;Mdina
+4590;Anetan;NRU;1;4592;Boe
+4593;Pietà;MLT;4;4595;Mdina
+4601;Vatican City;VAT;1;1800;Rome

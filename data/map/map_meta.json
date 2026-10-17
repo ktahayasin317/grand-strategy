@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "generator": "mapgen/1.0.0",
+  "generated_at_utc": "2026-10-17T11:06:45Z",
+  "map": {
+    "width": 5632,
+    "height": 2816,
+    "projection": "equirectangular",
+    "lon_min": -180.0,
+    "lon_max": 180.0,
+    "lat_min": -90.0,
+    "lat_max": 90.0,
+    "sea_province_id": 0,
+    "province_id_encoding": "bmp_rgb = ((id >> 16) & 0xFF, (id >> 8) & 0xFF, id & 0xFF)"
+  },
+  "counts": {
+    "provinces": 3633,
+    "nations": 229,
+    "land_adjacency_edges": 8844,
+    "sea_crossing_edges": 555,
+    "folded_tiny_provinces": 718,
+    "min_province_area_px": 12,
+    "max_strait_gap_px": 16
+  },
+  "sea_color": [
+    44,
+    86,
+    140
+  ],
+  "terrain_classes": {
+    "plains": {
+      "id": 1,
+      "color": [
+        124,
+        168,
+        90
+      ]
+    },
+    "forest": {
+      "id": 2,
+      "color": [
+        74,
+        124,
+        74
+      ]
+    },
+    "taiga": {
+      "id": 3,
+      "color": [
+        58,
+        96,
+        74
+      ]
+    },
+    "desert": {
+      "id": 4,
+      "color": [
+        214,
+        196,
+        140
+      ]
+    },
+    "mountain": {
+      "id": 5,
+      "color": [
+        150,
+        140,
+        128
+      ]
+    },
+    "tundra": {
+      "id": 6,
+      "color": [
+        190,
+        196,
+        186
+      ]
+    },
+    "marsh": {
+      "id": 7,
+      "color": [
+        104,
+        140,
+        120
+      ]
+    }
+  },
+  "sources": [
+    {
+      "dataset": "Natural Earth 1:10m admin-1 states/provinces",
+      "license": "public domain",
+      "url": "https://www.naturalearthdata.com/"
+    },
+    {
+      "dataset": "Natural Earth 1:10m admin-0 countries",
+      "license": "public domain",
+      "url": "https://www.naturalearthdata.com/"
+    },
+    {
+      "dataset": "Natural Earth 1:10m land / lakes / glaciated areas / geography regions",
+      "license": "public domain",
+      "url": "https://www.naturalearthdata.com/"
+    }
+  ],
+  "authoring_required": [
+    "value",
+    "population",
+    "industry",
+    "resources",
+    "infrastructure",
+    "supply",
+    "victory_points"
+  ],
+  "notes": [
+    "Province colours in definition.csv are key colours only; the rendered colour comes from nation colour / flag blending at runtime.",
+    "Nation colours are deterministic placeholders until the flag-blending pipeline exists.",
+    "Economy/value columns are intentionally empty: province value is authored content.",
+    "Sea province id 0 is a single implicit water body; sea zones are not modelled yet."
+  ]
+}

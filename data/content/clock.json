@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "start_date": { "year": 1936, "month": 1, "day": 1, "hour": 0 },
+  "hours_per_tick": 1,
+  "ticks_per_real_second": [0.0, 1.0, 2.0, 4.0, 8.0, 16.0],
+  "max_ticks_per_advance": 600,
+  "notes": [
+    "index 0 is the paused speed; indexes 1..5 are the speed steps (speed_1 .. speed_5)",
+    "hours_per_tick is the simulation granularity: one tick advances the calendar by this many hours",
+    "max_ticks_per_advance bounds catch-up after a hitch so a slow frame can never freeze the game"
+  ]
+}

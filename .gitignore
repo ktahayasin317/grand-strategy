@@ -1,0 +1,26 @@
+# Godot
+.godot/
+*.import
+export_presets.cfg
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+
+# Local toolchain (Godot builds, downloaded geodata) — reproducible via scripts
+tools/bin/
+tools/mapgen/geodata/
+
+# Generated heavy map rasters (regenerate with: tools\run_game.ps1 map)
+data/map/provinces.bmp
+data/map/terrain.bmp
+
+# Saves, screenshots logs, OS noise
+*.sav
+docs/screenshots/*.log
+Thumbs.db
+desktop.ini

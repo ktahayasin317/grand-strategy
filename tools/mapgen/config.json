@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "generator": "mapgen/1.0.0",
+  "map": {
+    "width": 5632,
+    "height": 2816,
+    "projection": "equirectangular",
+    "lon_min": -180.0,
+    "lon_max": 180.0,
+    "lat_min": -90.0,
+    "lat_max": 90.0
+  },
+  "province_source": {
+    "primary": "ne_10m_admin_1_states_provinces",
+    "fallback": "ne_10m_admin_0_countries",
+    "exclude_country_tags": ["ATA"]
+  },
+  "sea_province_id": 0,
+  "min_province_area_px": 12,
+  "max_strait_gap_px": 16,
+  "outputs": {
+    "dir": "data/map",
+    "write_preview": true
+  }
+}
