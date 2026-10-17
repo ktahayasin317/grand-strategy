@@ -26,6 +26,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import os
 import sys
 import time
 from collections import Counter
@@ -61,6 +62,16 @@ GEO_REGION_TERRAIN = [
     ("Range/mtn", "mountain"),
 ]
 
+
+def _build_timestamp() -> str:
+    """Reproducible build stamp: honour SOURCE_DATE_EPOCH, otherwise use the current time."""
+    epoch = os.environ.get("SOURCE_DATE_EPOCH")
+    if epoch:
+        try:
+            return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(int(epoch)))
+        except ValueError:
+            pass
+    return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 def log(msg: str) -> None:
     print(f"[mapgen] {msg}", flush=True)
@@ -741,7 +752,7 @@ def main(argv=None) -> int:
     meta_out = {
         "schema_version": cfg["schema_version"],
         "generator": cfg["generator"],
-        "generated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "generated_at_utc": _build_timestamp(),
         "map": {
             "width": W, "height": H,
             "projection": m["projection"],

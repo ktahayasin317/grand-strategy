@@ -22,8 +22,10 @@ python tools\mapgen\build_map.py
 python tools\mapgen\validate_map.py
 ```
 
-`build_map.py` needs `numpy` and `Pillow`. A full build takes ~50 s and is deterministic except for the
-`generated_at_utc` stamp in `map_meta.json`.
+`build_map.py` needs `numpy` and `Pillow`. A full build takes ~50 s and is deterministic: the only
+non-reproducible byte is the `generated_at_utc` stamp in `map_meta.json`, which honours
+`SOURCE_DATE_EPOCH` (`$env:SOURCE_DATE_EPOCH=1760000000; python tools\mapgen\build_map.py`) so
+byte-identical rebuilds are possible.
 
 ## Pipeline stages
 

@@ -136,4 +136,5 @@ a save whose schema version or map identity does not match throws instead of gue
 - `map_meta.json.schema_version`, `clock.json.schema_version`, save `schema_version`.
 - Bump on any breaking change; add a migration function next to the loader; never silently default.
 - The map generator's `generator` string identifies the producing version, so a map can be traced to
-  the code that made it.
+  the code that made it. Regeneration is byte-identical (including `generated_at_utc`) when
+  `SOURCE_DATE_EPOCH` is set.
